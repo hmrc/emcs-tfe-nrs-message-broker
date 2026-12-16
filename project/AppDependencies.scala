@@ -2,7 +2,7 @@ import sbt.*
 
 object AppDependencies {
 
-  private val hmrcBootstrapVersion = "9.11.0"
+  private val hmrcBootstrapVersion = "10.9.0"
   private val hmrcMongoVersion = "2.6.0"
   private val scalamockVersion = "6.0.0"
 
